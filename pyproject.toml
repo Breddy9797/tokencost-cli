@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tokencost-cli"
+version = "0.1.0"
+description = "Offline token estimator, context-window budgeter, and API cost calculator for LLM projects."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Breddy9797"}
+]
+keywords = ["ai", "llm", "tokens", "cost", "openai", "budget", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+]
+
+[project.scripts]
+tokencost = "tokencost_cli.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
